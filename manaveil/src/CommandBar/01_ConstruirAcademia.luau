@@ -402,6 +402,13 @@ end
 ------------------------------------------------------------------
 -- 7. Punto de aparicion de los jugadores
 ------------------------------------------------------------------
+-- Quitar el suelo de la plantilla (Baseplate y terreno) para que la Academia flote
+local baseplate = workspace:FindFirstChild("Baseplate")
+if baseplate then
+	baseplate:Destroy()
+end
+workspace.Terrain:Clear()
+
 for _, c in ipairs(workspace:GetChildren()) do
 	if c:IsA("SpawnLocation") then
 		c:Destroy()
