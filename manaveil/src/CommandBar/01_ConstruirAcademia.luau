@@ -72,9 +72,9 @@ local function label(part, text, offsetY)
 	local bb = Instance.new("BillboardGui")
 	bb.Name = "Letrero"
 	bb.Adornee = part
-	bb.Size = UDim2.fromOffset(240, 46)
+	bb.Size = UDim2.fromOffset(170, 32)
 	bb.StudsOffsetWorldSpace = Vector3.new(0, offsetY, 0)
-	bb.MaxDistance = 160
+	bb.MaxDistance = 110
 	bb.AlwaysOnTop = false
 	bb.Parent = part
 	local tl = Instance.new("TextLabel")
@@ -422,10 +422,11 @@ sp.Parent = workspace
 ------------------------------------------------------------------
 -- 8. Iluminacion: atardecer morado
 ------------------------------------------------------------------
-Lighting.ClockTime = 18.6
-Lighting.Brightness = 2
-Lighting.Ambient = Color3.fromRGB(90, 70, 140)
-Lighting.OutdoorAmbient = Color3.fromRGB(120, 95, 170)
+Lighting.ClockTime = 17.6
+Lighting.Brightness = 3
+Lighting.ExposureCompensation = 0.4
+Lighting.Ambient = Color3.fromRGB(130, 110, 180)
+Lighting.OutdoorAmbient = Color3.fromRGB(165, 140, 215)
 pcall(function()
 	Lighting.Technology = Enum.Technology.Future
 end)
@@ -438,12 +439,12 @@ if not atm then
 	atm = Instance.new("Atmosphere")
 	atm.Parent = Lighting
 end
-atm.Density = 0.25
+atm.Density = 0.15
 atm.Offset = 0.25
 atm.Color = Color3.fromRGB(170, 130, 220)
 atm.Decay = Color3.fromRGB(255, 150, 170)
 atm.Glare = 0.3
-atm.Haze = 1.2
+atm.Haze = 0.6
 
 local sky = Lighting:FindFirstChildOfClass("Sky")
 if not sky then
