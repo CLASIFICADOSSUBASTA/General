@@ -429,11 +429,11 @@ sp.Parent = workspace
 ------------------------------------------------------------------
 -- 8. Iluminacion: atardecer morado
 ------------------------------------------------------------------
-Lighting.ClockTime = 17.6
-Lighting.Brightness = 3
-Lighting.ExposureCompensation = 0.4
-Lighting.Ambient = Color3.fromRGB(130, 110, 180)
-Lighting.OutdoorAmbient = Color3.fromRGB(165, 140, 215)
+Lighting.ClockTime = 18.0
+Lighting.Brightness = 2.2
+Lighting.ExposureCompensation = 0
+Lighting.Ambient = Color3.fromRGB(110, 92, 160)
+Lighting.OutdoorAmbient = Color3.fromRGB(140, 118, 190)
 pcall(function()
 	Lighting.Technology = Enum.Technology.Future
 end)
@@ -476,7 +476,7 @@ if not cc then
 	cc.Name = "ManaveilColor"
 	cc.Parent = Lighting
 end
-cc.Saturation = 0.15
+cc.Saturation = 0.2
 cc.Contrast = 0.1
 cc.TintColor = Color3.fromRGB(240, 225, 255)
 
